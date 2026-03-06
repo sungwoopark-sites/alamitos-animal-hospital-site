@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alamitos Animal Hospital | Veterinarian in Westminster, CA</title>
+  <meta name="description" content="Alamitos Animal Hospital - trusted veterinarian in Westminster, CA for over 50 years. Vaccines, spay/neuter, dental, surgery, and emergency care for dogs and cats. Call (714) 893-3591.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Alamitos Animal Hospital | Westminster, CA Veterinarian">
+  <meta property="og:description" content="Trusted veterinary care in Westminster, CA for over 50 years. Walk-ins welcome. Call (714) 893-3591.">
+  <meta property="og:image" content="https://alamitos-animal-hospital-site.vercel.app/assets/images/hero.webp">
+  <meta property="og:url" content="https://alamitos-animal-hospital-site.vercel.app">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon -->
+  <link rel="icon" href="/assets/images/favicon.png" type="image/png">
+
+  <!-- Preconnect for fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- LCP preload -->
+  <link rel="preload" as="image" href="/assets/images/hero.webp">
+
+  <!-- Critical CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Non-critical animations (deferred) -->
+  <link rel="stylesheet" href="css/animations.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="css/animations.css"></noscript>
+
+  <!-- Google Fonts (non-render-blocking) -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Lato:wght@400;700&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Lato:wght@400;700&display=swap"></noscript>
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VeterinaryCare",
+    "name": "Alamitos Animal Hospital",
+    "url": "https://alamitos-animal-hospital-site.vercel.app",
+    "image": "https://alamitos-animal-hospital-site.vercel.app/assets/images/hero.webp",
+    "telephone": "(714) 893-3591",
+    "email": "alamitosadmin@alamitosanimalhospital.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "7122 Garden Grove Blvd.",
+      "addressLocality": "Westminster",
+      "addressRegion": "CA",
+      "postalCode": "92683",
+      "addressCountry": "US"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    ],
+    "description": "Alamitos Animal Hospital is your local veterinarian in Westminster serving all of your needs. We've been here for over 50 years.",
+    "sameAs": [
+      "https://www.facebook.com/alamitosanimalhospital1/",
+      "http://www.yelp.com/biz/alamitos-animal-hospital-westminster",
+      "https://www.instagram.com/alamitosanimalhospital/"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo-link" aria-label="Alamitos Animal Hospital Home">
+        <img src="/assets/images/logo.webp" alt="Alamitos Animal Hospital logo" width="215" height="81" class="logo-img">
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="tel:7148933591" class="nav-cta">Call (714) 893-3591</a>
+      </nav>
+      <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-hidden="true" aria-label="Mobile navigation">
+      <a href="#services" tabindex="-1">Services</a>
+      <a href="#about" tabindex="-1">About</a>
+      <a href="#contact" tabindex="-1">Contact</a>
+      <a href="tel:7148933591" tabindex="-1" class="mobile-cta">Call (714) 893-3591</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <img
+        src="/assets/images/hero.webp"
+        alt="Alamitos Animal Hospital exterior"
+        width="1440"
+        height="540"
+        fetchpriority="high"
+        class="hero-bg-img"
+      >
+      <div class="container hero-content">
+        <p class="hero-eyebrow">Westminster, CA &bull; Over 50 Years of Care</p>
+        <h1 class="hero-title">Alamitos<br>Animal Hospital</h1>
+        <p class="hero-subtitle">We are dedicated to providing excellent care for your companion. Walk-ins welcome.</p>
+        <div class="hero-actions">
+          <a href="tel:7148933591" class="btn btn-primary">Call (714) 893-3591</a>
+          <a href="#contact" class="btn btn-outline">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <div class="trust-bar">
+      <div class="container trust-inner">
+        <div class="trust-item">
+          <strong>Over 50 Years</strong>
+          <span>Serving Westminster</span>
+        </div>
+        <div class="trust-divider" aria-hidden="true"></div>
+        <div class="trust-item">
+          <strong>Walk-Ins Welcome</strong>
+          <span>Mon&ndash;Fri 9am&ndash;5pm</span>
+        </div>
+        <div class="trust-divider" aria-hidden="true"></div>
+        <div class="trust-item">
+          <strong>Emergency Line</strong>
+          <span><a href="tel:7149630909">(714) 963-0909</a></span>
+        </div>
+        <div class="trust-divider" aria-hidden="true"></div>
+        <div class="trust-item">
+          <strong>Dogs &amp; Cats</strong>
+          <span>Compassionate veterinary care</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Services -->
+    <section class="services section" id="services">
+      <div class="container">
+        <h2 class="section-title">Our Services</h2>
+        <p class="section-subtitle">Comprehensive veterinary care for dogs and cats in Westminster and surrounding communities</p>
+        <div class="services-grid">
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <h3>Vaccines</h3>
+            <p>Keeping your pet protected with up-to-date vaccinations tailored to their lifestyle and health needs.</p>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0 1 12 2.944a11.955 11.955 0 0 1-8.618 3.04A12.02 12.02 0 0 0 3 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            </div>
+            <h3>Spay &amp; Neuter</h3>
+            <p>Safe and compassionate spay and neuter procedures to support your pet's long-term health and wellbeing.</p>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <h3>Full Medical &amp; Surgical Services</h3>
+            <p>Comprehensive medical and surgical care performed with expertise and compassion for your companion.</p>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            </div>
+            <h3>Dental Services</h3>
+            <p>Professional dental care to keep your pet's teeth and gums healthy, preventing pain and disease.</p>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </div>
+            <h3>Digital Radiology</h3>
+            <p>State-of-the-art digital X-ray technology for accurate diagnostics and better care decisions.</p>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <h3>Emergency &amp; Urgent Care</h3>
+            <p>For emergencies, call <a href="tel:7149630909">(714) 963-0909</a> or visit <a href="http://www.vcaspecialtyvets.com/all-care" target="_blank" rel="noopener">VCA All Care</a>. Call us before coming in so we can advise you.</p>
+          </div>
+        </div>
+        <div class="services-note">
+          <p>Also offering: <strong>Complete Flea Control</strong> and <strong>Cremations</strong> (Group, Private, Clay Print available)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about section" id="about">
+      <div class="container about-grid">
+        <div class="about-image reveal">
+          <img src="/assets/images/hero2.webp" alt="Inside Alamitos Animal Hospital" width="1440" height="600" loading="lazy">
+        </div>
+        <div class="about-text reveal">
+          <h2>About Alamitos Animal Hospital</h2>
+          <p>Alamitos Animal Hospital is your local veterinarian in Westminster serving all of your needs. We are dedicated to providing excellent care.</p>
+          <p><strong>We've been here for over 50 years!</strong> Our practice has earned the trust of the Westminster community by consistently delivering compassionate, professional veterinary care for dogs and cats.</p>
+          <div class="about-details">
+            <div class="detail-item">
+              <strong>Address</strong>
+              <span>7122 Garden Grove Blvd.<br>Westminster, CA 92683</span>
+            </div>
+            <div class="detail-item">
+              <strong>Hours</strong>
+              <span>Mon&ndash;Fri: 9:00am &ndash; 5:00pm<br>Surgery drop-offs: 8:00am &ndash; 10:00am<br>Walk-ins welcome</span>
+            </div>
+            <div class="detail-item">
+              <strong>Phone</strong>
+              <span><a href="tel:7148933591">(714) 893-3591</a></span>
+            </div>
+            <div class="detail-item">
+              <strong>Pets Seen</strong>
+              <span>Dogs &amp; Cats</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <h2>Contact Us</h2>
+          <p>We'd love to help your pet. Call us, email, or send a message below. Walk-ins are welcome during regular hours.</p>
+          <div class="contact-details">
+            <div class="contact-row">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.63 3.25 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6.29 6.29l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <a href="tel:7148933591">(714) 893-3591</a>
+            </div>
+            <div class="contact-row">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a href="mailto:alamitosadmin@alamitosanimalhospital.com">alamitosadmin@alamitosanimalhospital.com</a>
+            </div>
+            <div class="contact-row">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>7122 Garden Grove Blvd., Westminster, CA 92683</span>
+            </div>
+            <div class="contact-row">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <span>Mon&ndash;Fri: 9:00am &ndash; 5:00pm</span>
+            </div>
+          </div>
+          <div class="social-links" aria-label="Social media links">
+            <a href="https://www.facebook.com/alamitosanimalhospital1/" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="http://www.yelp.com/biz/alamitos-animal-hospital-westminster" target="_blank" rel="noopener" aria-label="Yelp">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/alamitosanimalhospital/" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form" action="https://formspree.io/f/xyzformspree" method="POST" novalidate>
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required autocomplete="name">
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" name="phone" placeholder="Your phone number" autocomplete="tel">
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="Your email" required autocomplete="email">
+            </div>
+            <div class="form-group">
+              <label for="pet">Pet Name &amp; Type</label>
+              <input type="text" id="pet" name="pet" placeholder="e.g. Max (Dog)">
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="How can we help?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="/assets/images/logo.webp" alt="Alamitos Animal Hospital" width="130" height="49" loading="lazy">
+        <p>Trusted veterinary care in Westminster, CA<br>for over 50 years.</p>
+      </div>
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h3>Contact</h3>
+        <p><a href="tel:7148933591">(714) 893-3591</a></p>
+        <p>7122 Garden Grove Blvd.<br>Westminster, CA 92683</p>
+        <p>Mon&ndash;Fri: 9:00am &ndash; 5:00pm</p>
+        <p><strong>Emergency:</strong> <a href="tel:7149630909">(714) 963-0909</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Alamitos Animal Hospital. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

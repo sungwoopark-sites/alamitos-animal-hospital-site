@@ -1,0 +1,47 @@
+{
+  "business_name": "Alamitos Animal Hospital",
+  "phone": "(714) 893-3591",
+  "emergency_phone": "(714) 963-0909",
+  "email": "alamitosadmin@alamitosanimalhospital.com",
+  "address": "7122 Garden Grove Blvd., Westminster, CA 92683",
+  "hours": "Monday-Friday: 9:00am - 5:00pm | Drop-offs for surgery: 8:00am - 10:00am",
+  "appointment_note": "Walk-ins accepted. Appointments made for surgeries only.",
+  "founded": "Over 50 years",
+  "doctor": "Dr. Albert Leung",
+  "services": [
+    "Vaccines",
+    "Spay/Neuter",
+    "Full Medical & Surgical Services",
+    "Dental Services",
+    "Digital Radiology",
+    "Complete Flea Control",
+    "Emergency & Urgent Care",
+    "Cremations (Group, Private, Clay Print available)"
+  ],
+  "pets_seen": ["Dogs", "Cats"],
+  "about_text": "Alamitos Animal Hospital is your local veterinarian in Westminster serving all of your needs. We are dedicated to providing excellent care. We've been here for over 50 years!",
+  "slider_texts": [
+    {"title": "We've Been Here For Over 50 Years!", "caption": "We are dedicated to providing excellent care. Call to learn more."},
+    {"title": "Care For Your Friend", "caption": "As well as yourself."},
+    {"title": "Caring For All Animals", "caption": "All animals deserve compassionate veterinary care."}
+  ],
+  "testimonials": [],
+  "team_members": [],
+  "social_links": {
+    "facebook": "https://www.facebook.com/alamitosanimalhospital1/",
+    "yelp": "http://www.yelp.com/biz/alamitos-animal-hospital-westminster",
+    "instagram": "https://www.instagram.com/alamitosanimalhospital/"
+  },
+  "brand_colors": {
+    "primary": "#438181",
+    "secondary": "#3b8d80",
+    "accent": "#7fa8a8"
+  },
+  "images_downloaded": [
+    "assets/images/hero1-orig.jpg",
+    "assets/images/hero2-orig.jpg",
+    "assets/images/logo-full.jpg"
+  ],
+  "original_site": "http://www.alamitosanimalhospital.com/",
+  "scraping_notes": "Site has invalid SSL cert. Scraped via HTTP. Hero images from CDN (cdcssl.ibsrv.net). Logo from original storage URL. Services extracted from our-services.html. 203 Yelp reviews but no testimonials on site."
+}
